@@ -9,17 +9,34 @@
 
 ---
 
+
 ## 👨‍💻 About Me
 
-Hi! I'm **Sense Hasan Ananditya**, an Informatics student who enjoys exploring technology and developing software applications.
+<div align="center">
 
-I'm interested in building web applications, mobile applications, and learning new technologies. I enjoy turning ideas into functional projects while continuously improving my programming skills.
+### Hello, I'm Sense Hasan Ananditya 👋
 
-- 🎓 Informatics Student
-- 💻 Interested in Web Development & Mobile Development
-- 🚀 Currently exploring Laravel and Flutter
-- 📚 Always learning new technologies
-- 🎯 Focused on building useful applications
+**Informatics Student | Web & Mobile Developer**
+
+🎓 Universitas Muhammadiyah Magelang (UNIMMA)  
+📚 5th Semester — Informatics Engineering
+
+</div>
+
+I'm an Informatics student at Universitas Muhammadiyah Magelang (UNIMMA), currently in my 5th semester. I'm interested in software development, especially web applications, mobile applications, and backend development.
+
+Currently, I'm learning and exploring:
+
+- 🌐 **Web Development:** PHP, Laravel, HTML, CSS, and JavaScript.
+- 📱 **Mobile Programming:** Flutter and Dart.
+- 🔗 **Web Services:** REST API, HTTP, and frontend-backend integration.
+- 🗄️ **Database & Backend:** Supabase, SQL, and database management.
+- 🛠️ **Development Tools:** Git, GitHub, VS Code, and Postman.
+
+I enjoy building projects, experimenting with new technologies, and improving my programming skills through hands-on practice.
+
+**My goal is to become a skilled software developer and build applications that solve real-world problems.**
+
 
 ---
 

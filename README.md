@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:7C3AED&height=220&section=header&text=SENSE%20HASAN&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Informatics%20Student%20-%20Web%20and%20Mobile%20Developer&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:7C3AED&height=220&section=header&text=SENSE%20HASAN%20ANANDITYA&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Informatics%20Student%20-%20Web%20and%20Mobile%20Developer&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Sense+Hasan;Informatics+Student;Building+Projects+and+Learning+Every+Day" />
 

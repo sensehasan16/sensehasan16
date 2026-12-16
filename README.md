@@ -40,17 +40,31 @@ I enjoy building projects, experimenting with new technologies, and improving my
 
 ---
 
-## ⚡ Tech Stack
+## ⚡ Tech Stack & Technologies
 
 <div align="center">
 
-### Languages & Frameworks
+### 💻 Programming Languages
+<img src="https://skillicons.dev/icons?i=php,dart,html,css,js" />
 
-<img src="https://skillicons.dev/icons?i=php,laravel,dart,flutter,html,css,js" />
+### 🚀 Frameworks & Development
+<img src="https://skillicons.dev/icons?i=laravel,flutter" />
 
-### Database & Tools
+### 🗄️ Database & Backend
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase" />
 
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,postman" />
+### 🔧 Tools & API Development
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+
+</div>
+
+### 📖 Currently Learning
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Web%20Services-REST%20API-2563EB?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Mobile%20Programming-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+<img src="https://img.shields.io/badge/Backend-Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
 
 </div>
 

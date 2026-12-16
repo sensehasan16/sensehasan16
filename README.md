@@ -18,8 +18,8 @@
 
 **Informatics Student | Web & Mobile Developer**
 
-🎓 Universitas Muhammadiyah Magelang (UNIMMA)  
-📚 5th Semester — Informatics Engineering
+🎓 Universitas Muhammadiyah Magelang 
+📚 Informatics Engineering
 
 </div>
 

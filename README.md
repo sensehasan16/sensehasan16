@@ -1,128 +1,92 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:7C3AED&height=220&section=header&text=SENSE%20HASAN%20ANANDITYA&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Informatics%20Student%20-%20Web%20and%20Mobile%20Developer&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Sense+Hasan+Ananditya;Informatics+Student;Building+Projects+and+Learning+Every+Day" />
-
-</div>
-
-
----
-
-
-## 👨‍💻 About Me
 
 <div align="center">
 
-### Hello, I'm Sense Hasan Ananditya 👋
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:1E3A5F&height=150&section=header&text=Sense%20Hasan%20Ananditya&fontSize=34&fontColor=FFFFFF&fontAlignY=50" width="100%" />
 
-**Informatics Student | Web & Mobile Developer**
-
-🎓 Universitas Muhammadiyah Magelang 
-📚 Informatics Engineering
-
-</div>
-
-I'm an Informatics student at Universitas Muhammadiyah Magelang (UNIMMA), currently in my 5th semester. I'm interested in software development, especially web applications, mobile applications, and backend development.
-
-Currently, I'm learning and exploring:
-
-- 🌐 **Web Development:** PHP, Laravel, HTML, CSS, and JavaScript.
-- 📱 **Mobile Programming:** Flutter and Dart.
-- 🔗 **Web Services:** REST API, HTTP, and frontend-backend integration.
-- 🗄️ **Database & Backend:** Supabase, SQL, and database management.
-- 🛠️ **Development Tools:** Git, GitHub, VS Code, and Postman.
-
-I enjoy building projects, experimenting with new technologies, and improving my programming skills through hands-on practice.
-
-**My goal is to become a skilled software developer and build applications that solve real-world problems.**
-
-
----
-
-## ⚡ Tech Stack & Technologies
-
-<div align="center">
-
-### 💻 Programming Languages
-<img src="https://skillicons.dev/icons?i=php,dart,html,css,js" />
-
-### 🚀 Frameworks & Development
-<img src="https://skillicons.dev/icons?i=laravel,flutter" />
-
-### 🗄️ Database & Backend
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase" />
-
-### 🔧 Tools & API Development
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-
-</div>
-
-### 📖 Currently Learning
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Web%20Services-REST%20API-2563EB?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Mobile%20Programming-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/Backend-Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+<p>
+  <b>Informatics Student · Web & Mobile Development</b><br>
+  Universitas Muhammadiyah Magelang
+</p>
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## About
+
+Hello! I'm Sense Hasan Ananditya, an Informatics student at Universitas Muhammadiyah Magelang (UNIMMA), currently in my fifth semester.
+
+I'm interested in software development, particularly web and mobile applications. I enjoy learning new technologies and building projects as part of my development journey.
+
+Currently, I'm focusing on:
+
+- Web development with PHP and Laravel.
+- Mobile application development with Flutter and Dart.
+- Web Services and REST API integration.
+- Database and backend development using Supabase.
+
+---
+
+## Technologies
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=php,laravel,dart,flutter,html,css,js,mysql,supabase,git,github,vscode,postman" />
+
+</div>
+
+---
+
+## Selected Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🏃 Run Event</h3>
+### Run Event
 
-A web-based running event registration platform with event management, participant registration, and payment integration.
+A web-based running event registration platform with event management and participant registration.
 
-**Tech Stack:** Laravel, PHP, MySQL
+**Laravel · PHP · MySQL**
 
-<a href="https://github.com/sensehasan16/project-web-lari">View Repository →</a>
+[Repository](https://github.com/sensehasan16/project-web-lari)
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🏥 Klinik Kesehatan</h3>
+### Klinik Kesehatan
 
-A web-based clinic management application for managing doctors, patients, and medical examinations.
+A web-based clinic administration system for managing doctors, patients, and appointments.
 
-**Tech Stack:** Laravel, PHP
+**Laravel · PHP**
 
-<a href="https://github.com/sensehasan16/kelinik-kesehatan">View Repository →</a>
+[Repository](https://github.com/sensehasan16/kelinik-kesehatan)
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-<h3>🥗 SidiFood</h3>
+### SidiFood
 
-A mobile application for food recommendations, barcode scanning, food comparison, and nutrition tracking.
+A mobile application for food recommendations, barcode scanning, and nutrition tracking.
 
-**Tech Stack:** Flutter, Dart
+**Flutter · Dart**
 
-<a href="https://github.com/sensehasan16/front-end-sidifood">Frontend →</a>
+[Frontend](https://github.com/sensehasan16/front-end-sidifood)
 
-<br>
-
-<a href="https://github.com/sensehasan16/backend-sidifood">Backend →</a>
+[Backend](https://github.com/sensehasan16/backend-sidifood)
 
 </td>
 <td width="50%" valign="top">
 
-<h3>📚 API Toko Buku</h3>
+### API Toko Buku
 
-A web-based book store project developed to explore web application and API development.
+A bookstore web application project focused on web development and API integration.
 
-**Tech Stack:** Laravel, PHP
+**Laravel · PHP**
 
-<a href="https://github.com/sensehasan16/API-TOKO-BUKU">View Repository →</a>
+[Repository](https://github.com/sensehasan16/API-TOKO-BUKU)
 
 </td>
 </tr>
@@ -130,55 +94,31 @@ A web-based book store project developed to explore web application and API deve
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sensehasan16&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sensehasan16&show_icons=true&theme=transparent&hide_border=true&title_color=60A5FA&icon_color=60A5FA&text_color=C9D1D9" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sensehasan16&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sensehasan16&layout=compact&theme=transparent&hide_border=true&title_color=60A5FA&text_color=C9D1D9" />
 
 <br><br>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=sensehasan16&theme=tokyonight&hide_border=true" />
+<img src="https://raw.githubusercontent.com/sensehasan16/sensehasan16/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
 
 </div>
 
 ---
 
-## 🐍 Contribution Activity
+## Contact
+
+- GitHub: [@sensehasan16](https://github.com/sensehasan16)
+- Email: [sensehasan00@gmail.com](mailto:sensehasan00@gmail.com)
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/sensehasan16/sensehasan16/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
-
-</div>
-
 
 ---
 
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/sensehasan16">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="mailto:sensehasan00@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2563EB,100:0F172A&height=120&section=footer" width="100%" />
-
-### "Code. Learn. Build. Repeat." 💙
-
-Thanks for visiting my GitHub profile!
+<sub>Building, learning, and improving one project at a time.</sub>
 
 </div>

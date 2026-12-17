@@ -36,58 +36,78 @@ Currently, I'm focusing on:
 
 ## Selected Projects
 
+<p>
+  A few projects I've worked on during my learning journey.
+</p>
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Run Event
+<a href="https://github.com/sensehasan16/project-web-lari">
+<img src="https://sensehasan.my.id/assets/images/website_lari3.png" width="100%" alt="Mau Run - Running Event Platform">
+</a>
 
-A web-based running event registration platform with event management and participant registration.
+### Mau Run
 
-**Laravel · PHP · MySQL**
+A running event platform that helps users discover and register for running events across Indonesia. Includes an admin dashboard for managing events and participants.
 
-[Repository](https://github.com/sensehasan16/project-web-lari)
+**Built with:** PHP · MySQL · HTML · CSS · Midtrans Sandbox
+
+[View Repository ↗](https://github.com/sensehasan16/project-web-lari)
 
 </td>
+
 <td width="50%" valign="top">
+
+<a href="https://github.com/sensehasan16/kelinik-kesehatan">
+<img src="https://sensehasan.my.id/assets/images/k1.png" width="100%" alt="Klinik Kesehatan Dashboard">
+</a>
 
 ### Klinik Kesehatan
 
-A web-based clinic administration system for managing doctors, patients, and appointments.
+An administrative dashboard for managing doctor records, patient data, and medical examination results, with statistical summaries.
 
-**Laravel · PHP**
+**Built with:** PHP · MySQL
 
-[Repository](https://github.com/sensehasan16/kelinik-kesehatan)
+[View Repository ↗](https://github.com/sensehasan16/kelinik-kesehatan)
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### SidiFood
+<a href="https://github.com/sensehasan16/front-end-sidifood">
+<img src="https://sensehasan.my.id/assets/images/project3.png" width="100%" alt="SiDiFood Mobile Application">
+</a>
 
-A mobile application for food recommendations, barcode scanning, and nutrition tracking.
+### SiDiFood
 
-**Flutter · Dart**
+A mobile application designed to help users manage their eating habits through daily calorie targets and food recommendations.
 
-[Frontend](https://github.com/sensehasan16/front-end-sidifood)
+**Built with:** Flutter · Dart · PHP · REST API
 
-[Backend](https://github.com/sensehasan16/backend-sidifood)
+[Frontend Repository ↗](https://github.com/sensehasan16/front-end-sidifood)
+
+[Backend Repository ↗](https://github.com/sensehasan16/backend-sidifood)
 
 </td>
+
 <td width="50%" valign="top">
 
-### API Toko Buku
+### More Projects
 
-A bookstore web application project focused on web development and API integration.
+Besides these projects, I also work on smaller experiments and coursework as part of my Informatics studies.
 
-**Laravel · PHP**
-
-[Repository](https://github.com/sensehasan16/API-TOKO-BUKU)
+[Explore All Repositories ↗](https://github.com/sensehasan16?tab=repositories)
 
 </td>
 </tr>
 </table>
+
+
+
 
 ---
 

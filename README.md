@@ -1,12 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:1E3A5F&height=150&section=header&text=Sense%20Hasan%20Ananditya&fontSize=34&fontColor=FFFFFF&fontAlignY=50" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:7C3AED&height=220&section=header&text=SENSE%20HASAN%20ANANDITYA&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Informatics%20Student%20-%20Web%20and%20Mobile%20Developer&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
 
-<p>
-  <b>Informatics Student · Web & Mobile Development</b><br>
-  Universitas Muhammadiyah Magelang
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Sense+Hasan+Ananditya;Informatics+Student;Building+Projects+and+Learning+Every+Day" />
 
 </div>
 

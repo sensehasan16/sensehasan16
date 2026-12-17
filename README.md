@@ -11,7 +11,7 @@
 
 ## About
 
-Hello! I'm Sense Hasan Ananditya, an Informatics student at Universitas Muhammadiyah Magelang (UNIMMA), currently in my fifth semester.
+Hello! I'm Sense Hasan Ananditya, an Informatics student at Universitas Muhammadiyah Magelang, currently in my fifth semester.
 
 I'm interested in software development, particularly web and mobile applications. I enjoy learning new technologies and building projects as part of my development journey.
 
